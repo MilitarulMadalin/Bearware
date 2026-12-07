@@ -1,0 +1,58 @@
+  <!DOCTYPE html>
+  <html lang="ro">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BearWare - Inregistrare</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body class="pagina-auth">
+    <nav id="nav"></nav>
+
+    <main class="auth-wrap">
+      <form id="form-register" class="auth-card" novalidate>
+        <h1>Creează cont</h1>
+        <p class="auth-sub">Alătură-te BearWare și raportează observații</p>
+
+        <label for="nume" class="sr-only">Nume</label>
+        <div class="camp">
+          <svg class="camp-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+          <input type="text" id="nume" name="nume" placeholder="Nume" autocomplete="name" required>
+        </div>
+
+        <label for="email" class="sr-only">Email</label>
+        <div class="camp">
+          <svg class="camp-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <input type="email" id="email" name="email" placeholder="Adresă de email" autocomplete="email" required>
+        </div>
+
+        <label for="parola" class="sr-only">Parolă</label>
+        <div class="camp">
+          <svg class="camp-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          <input type="password" id="parola" name="parola" minlength="6" placeholder="Parolă" autocomplete="new-password" required>
+          <button type="button" class="arata-parola" data-pentru="parola" aria-label="Arată parola" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+
+        <label for="parola2" class="sr-only">Confirmă parola</label>
+        <div class="camp">
+          <svg class="camp-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          <input type="password" id="parola2" name="parola2" minlength="6" placeholder="Confirmă parola" autocomplete="new-password" required>
+          <button type="button" class="arata-parola" data-pentru="parola2" aria-label="Arată parola" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+
+        <button type="submit" class="auth-btn">Creează cont</button>
+
+        <p class="mesaj" id="mesaj" aria-live="polite"></p>
+
+        <div class="auth-jos">Ai deja cont? <a href="login.html">Autentifică-te</a></div>
+      </form>
+    </main>
+
+    <script src="js/navbar.js"></script>
+    <script src="js/formulare.js"></script>
+  </body>
+  </html>
