@@ -42,6 +42,16 @@ const ZILE_RECENTE = 30; // o observație e „recentă” dacă are cel mult 30
 const CULOARE_URS = [200, 30, 30]; // roșu
 const CULOARE_URME = [240, 140, 20]; // portocaliu
 
+// Cheia ArcGIS vine din js/arcgis-config.js (variabila globală esriConfig).
+// O copiem explicit în configurația SDK-ului și o trimitem la fiecare cerere de rutare,
+// altfel serviciul de rutare cere autentificare cu un cont ArcGIS.
+const API_KEY = esriConfig.apiKey || window.esriConfig?.apiKey || null;
+if (API_KEY) {
+  esriConfig.apiKey = API_KEY;
+} else {
+  console.warn("Lipsește cheia ArcGIS: creează js/arcgis-config.js după modelul arcgis-config.example.js");
+}
+
 // ---------------------------------------------------------------------------
 // T1 – harta (componenta <arcgis-map> din index.html)
 // ---------------------------------------------------------------------------
@@ -246,7 +256,7 @@ let modPeJos = null;
 async function gasesteModPeJos() {
   if (modPeJos !== null) return modPeJos;
   try {
-    const descriere = await networkService.fetchServiceDescription(ROUTE_URL, esriConfig.apiKey);
+    const descriere = await networkService.fetchServiceDescription(ROUTE_URL, API_KEY);
     modPeJos =
       descriere.supportedTravelModes.find((m) => m.name === "Walking Time") ||
       descriere.supportedTravelModes.find((m) => /walk/i.test(m.name)) ||
@@ -259,6 +269,10 @@ async function gasesteModPeJos() {
 
 async function calculeazaTraseu(cuBariere = true) {
   if (!punctStart || !punctDestinatie) return;
+  if (!API_KEY) {
+    arataMesaj("Lipsește cheia ArcGIS. Pune fișierul js/arcgis-config.js și reîncarcă pagina.", "eroare");
+    return;
+  }
   arataMesaj("Se calculează traseul...");
   btnFaraBariere.hidden = true;
   listaIndicatii.innerHTML = "";
@@ -266,6 +280,7 @@ async function calculeazaTraseu(cuBariere = true) {
   const bariere = cuBariere ? await construiesteZoneEvitare() : [];
 
   const parametri = new RouteParameters({
+    apiKey: API_KEY, // cheia trimisă direct, ca să nu apară fereastra de login ArcGIS
     stops: new FeatureSet({
       features: [new Graphic({ geometry: punctStart }), new Graphic({ geometry: punctDestinatie })],
     }),
