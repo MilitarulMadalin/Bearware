@@ -1,0 +1,383 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5408,
+          45.4146
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "type": "bear",
+        "latitude": 45.4146,
+        "longitude": 25.5408,
+        "observed_at": "2026-12-12T07:40:00Z",
+        "description": "Ursoaică cu doi pui lângă tomberoanele de pe strada principală din Bușteni",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Radu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5455,
+          45.3968
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "type": "bear",
+        "latitude": 45.3968,
+        "longitude": 25.5455,
+        "observed_at": "2026-12-10T18:15:00Z",
+        "description": "Urs adult care traversa DN1 în zona Poiana Țapului",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Ioana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5432,
+          45.3502
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "type": "track",
+        "latitude": 45.3502,
+        "longitude": 25.5432,
+        "observed_at": "2026-12-08T09:00:00Z",
+        "description": "Urme proaspete în zăpadă lângă stația de telegondolă din Sinaia",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Mihai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.529,
+          45.3605
+        ]
+      },
+      "properties": {
+        "id": 4,
+        "type": "bear",
+        "latitude": 45.3605,
+        "longitude": 25.529,
+        "observed_at": "2026-12-05T16:30:00Z",
+        "description": "Urs la marginea pădurii, pe drumul spre Cota 1400",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Elena"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4646,
+          45.4053
+        ]
+      },
+      "properties": {
+        "id": 5,
+        "type": "track",
+        "latitude": 45.4053,
+        "longitude": 25.4646,
+        "observed_at": "2026-12-03T11:20:00Z",
+        "description": "Urme pe poteca de lângă Cabana Babele",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Andrei"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4728,
+          45.3906
+        ]
+      },
+      "properties": {
+        "id": 6,
+        "type": "bear",
+        "latitude": 45.3906,
+        "longitude": 25.4728,
+        "observed_at": "2026-11-30T08:10:00Z",
+        "description": "Urs care căuta mâncare lângă Cabana Piatra Arsă",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Ana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.503,
+          45.4
+        ]
+      },
+      "properties": {
+        "id": 7,
+        "type": "track",
+        "latitude": 45.4,
+        "longitude": 25.503,
+        "observed_at": "2026-11-27T13:45:00Z",
+        "description": "Urme și scobituri în scoarța copacilor pe Valea Jepilor",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Radu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.441,
+          45.458
+        ]
+      },
+      "properties": {
+        "id": 8,
+        "type": "bear",
+        "latitude": 45.458,
+        "longitude": 25.441,
+        "observed_at": "2026-11-25T17:00:00Z",
+        "description": "Urs văzut de la distanță sub Cabana Mălăiești",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Ioana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.54,
+          45.48
+        ]
+      },
+      "properties": {
+        "id": 9,
+        "type": "track",
+        "latitude": 45.48,
+        "longitude": 25.54,
+        "observed_at": "2026-11-22T10:30:00Z",
+        "description": "Urme lângă Cabana Gura Diham",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Mihai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.548,
+          45.47
+        ]
+      },
+      "properties": {
+        "id": 10,
+        "type": "bear",
+        "latitude": 45.47,
+        "longitude": 25.548,
+        "observed_at": "2026-11-20T06:50:00Z",
+        "description": "Urs pe drumul forestier spre Poiana Izvoarelor",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Elena"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.28,
+          45.55
+        ]
+      },
+      "properties": {
+        "id": 11,
+        "type": "bear",
+        "latitude": 45.55,
+        "longitude": 25.28,
+        "observed_at": "2026-12-11T15:20:00Z",
+        "description": "Urs în Prăpăstiile Zărneștilor, aproape de potecă",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Andrei"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.277,
+          45.531
+        ]
+      },
+      "properties": {
+        "id": 12,
+        "type": "track",
+        "latitude": 45.531,
+        "longitude": 25.277,
+        "observed_at": "2026-12-06T12:00:00Z",
+        "description": "Urme mari pe poteca spre Cabana Curmătura",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Ana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.237,
+          45.524
+        ]
+      },
+      "properties": {
+        "id": 13,
+        "type": "bear",
+        "latitude": 45.524,
+        "longitude": 25.237,
+        "observed_at": "2026-12-01T09:40:00Z",
+        "description": "Urs lângă Cabana Plaiul Foii",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Radu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.29,
+          45.542
+        ]
+      },
+      "properties": {
+        "id": 14,
+        "type": "track",
+        "latitude": 45.542,
+        "longitude": 25.29,
+        "observed_at": "2026-11-26T14:10:00Z",
+        "description": "Urme lângă Fântâna lui Botorog",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Ioana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.415,
+          45.387
+        ]
+      },
+      "properties": {
+        "id": 15,
+        "type": "bear",
+        "latitude": 45.387,
+        "longitude": 25.415,
+        "observed_at": "2026-10-28T07:15:00Z",
+        "description": "Urs lângă Cabana Padina (observație mai veche)",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Mihai"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.434,
+          45.394
+        ]
+      },
+      "properties": {
+        "id": 16,
+        "type": "track",
+        "latitude": 45.394,
+        "longitude": 25.434,
+        "observed_at": "2026-10-20T10:00:00Z",
+        "description": "Urme la Cabana Peștera (observație mai veche)",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Elena"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.283,
+          45.536
+        ]
+      },
+      "properties": {
+        "id": 17,
+        "type": "bear",
+        "latitude": 45.536,
+        "longitude": 25.283,
+        "observed_at": "2026-10-15T16:40:00Z",
+        "description": "Urs pe Piatra Mică (observație mai veche)",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Andrei"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.527,
+          45.36
+        ]
+      },
+      "properties": {
+        "id": 18,
+        "type": "track",
+        "latitude": 45.36,
+        "longitude": 25.527,
+        "observed_at": "2026-10-10T08:20:00Z",
+        "description": "Urme în zona Cota 1400 (observație mai veche)",
+        "photo_url": "",
+        "status": "approved",
+        "user_name": "Ana"
+      }
+    }
+  ]
+}
