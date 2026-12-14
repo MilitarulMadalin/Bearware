@@ -10,3 +10,6 @@ backend/.env
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Cheia ArcGIS (frontend)
+frontend/js/arcgis-config.js

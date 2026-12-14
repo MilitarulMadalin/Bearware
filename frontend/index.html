@@ -4,16 +4,43 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BearWare - Harta</title>
+  <!-- Cheia ArcGIS (fișier local, nu e pe GitHub; vezi js/arcgis-config.example.js).
+       Trebuie încărcat ÎNAINTE de SDK-ul ArcGIS. -->
+  <script src="js/arcgis-config.js"></script>
   <script type="module" src="https://js.arcgis.com/5.2/"></script>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/map.css">
 </head>
 <body class="pagina-harta">
   <nav id="nav"></nav>
 
-  <arcgis-map basemap="topo-vector" center="25, 45.5" zoom="7">
+  <arcgis-map basemap="topo-vector" center="25.42, 45.45" zoom="10">
     <arcgis-zoom slot="top-left"></arcgis-zoom>
+    <arcgis-legend slot="bottom-left"></arcgis-legend>
+
+    <!-- Panoul pentru traseul sigur (T6) -->
+    <div id="panou-traseu" class="panou-harta" slot="top-right">
+      <h3>Traseu sigur</h3>
+      <div class="butoane">
+        <button id="btn-start" type="button">Alege start</button>
+        <button id="btn-destinatie" type="button">Alege destinație</button>
+      </div>
+      <div class="butoane">
+        <button id="btn-traseu" type="button" class="principal" disabled>Traseu sigur</button>
+        <button id="btn-sterge-traseu" type="button">Șterge</button>
+      </div>
+      <p id="mesaj-traseu" class="mesaj mesaj-info">Se încarcă harta...</p>
+      <button id="btn-fara-bariere" type="button" hidden>Arată ruta fără ocolirea urșilor</button>
+      <ol id="indicatii-traseu"></ol>
+      <hr>
+      <div class="butoane">
+        <button id="btn-zone" type="button">Ascunde zonele de evitare</button>
+        <button id="btn-densitate" type="button">Hartă de densitate</button>
+      </div>
+    </div>
   </arcgis-map>
 
   <script src="js/navbar.js"></script>
+  <script type="module" src="js/map.js"></script>
 </body>
 </html>
